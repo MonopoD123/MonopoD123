@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="354" viewBox="0 0 1200 354" role="img" aria-labelledby="title">
+<title id="title">MonopoD123 · AntiLTE VPN · Android, Android TV, Windows, Linux</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#081d32"/><stop offset=".54" stop-color="#090f20"/><stop offset="1" stop-color="#101637"/></linearGradient>
+<linearGradient id="ice" x1="0" x2="1" y1="0" y2=".6"><stop stop-color="#61f7ff"/><stop offset=".55" stop-color="#489fff"/><stop offset="1" stop-color="#a383ff"/></linearGradient>
+<linearGradient id="face" x2=".8" y2="1"><stop stop-color="#114877"/><stop offset=".55" stop-color="#10234d"/><stop offset="1" stop-color="#232256"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#1965cb" stop-opacity=".68"/><stop offset="1" stop-color="#105dd1" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#6fbfff" opacity=".23"/></pattern>
+<clipPath id="frame"><rect x="1" y="1" width="1198" height="352" rx="26"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1200" height="354" fill="url(#bg)"/>
+<ellipse cx="955" cy="180" rx="342" ry="295" fill="url(#halo)"/>
+<path fill="url(#grid)" d="M624 0H1200V354H624Z"/>
+<g fill="none" stroke="url(#ice)" stroke-width="1.25">
+<path opacity="0.13" d="M560 390 C740 380 758 50 961 165 S1130 100 1250 28"/>
+<path opacity="0.15" d="M560 384 C740 366 758 65 961 169 S1130 109 1250 36"/>
+<path opacity="0.16" d="M560 378 C740 352 758 80 961 173 S1130 118 1250 44"/>
+<path opacity="0.18" d="M560 372 C740 338 758 95 961 177 S1130 127 1250 52"/>
+<path opacity="0.20" d="M560 366 C740 324 758 110 961 181 S1130 136 1250 60"/>
+<path opacity="0.22" d="M560 360 C740 310 758 125 961 185 S1130 145 1250 68"/>
+<path opacity="0.23" d="M560 354 C740 296 758 140 961 189 S1130 154 1250 76"/>
+<path opacity="0.25" d="M560 348 C740 282 758 155 961 193 S1130 163 1250 84"/>
+<path opacity="0.27" d="M560 342 C740 268 758 170 961 197 S1130 172 1250 92"/>
+<path opacity="0.28" d="M560 336 C740 254 758 185 961 201 S1130 181 1250 100"/>
+<path opacity="0.30" d="M560 330 C740 240 758 200 961 205 S1130 190 1250 108"/>
+<path opacity="0.32" d="M560 324 C740 226 758 215 961 209 S1130 199 1250 116"/>
+<path opacity="0.33" d="M560 318 C740 212 758 230 961 213 S1130 208 1250 124"/>
+<path opacity="0.35" d="M560 312 C740 198 758 245 961 217 S1130 217 1250 132"/>
+<path opacity="0.37" d="M560 306 C740 184 758 260 961 221 S1130 226 1250 140"/>
+</g>
+<g transform="translate(951 177)" fill="none">
+<circle r="149" stroke="#719dff" stroke-opacity=".33" stroke-dasharray="2 7" stroke-width="2"/>
+<circle r="130" stroke="#53c6ff" stroke-opacity=".29"/>
+<path d="M-130 0A130 130 0 0 1 -47 -121M130 0A130 130 0 0 1 47 121" stroke="url(#ice)" stroke-width="2.5"/>
+<circle cx="-130" r="5" fill="#6bfaff"/><circle cx="130" r="5" fill="#9985ff"/>
+<path d="M0 -105Q41 -78 90 -70L86 0Q82 68 0 110Q-82 68 -86 0L-90 -70Q-41 -78 0 -105Z" fill="url(#face)" stroke="url(#ice)" stroke-width="5"/>
+<path d="M0 -91Q36 -69 77 -60L73 0Q69 58 0 95Q-69 58 -73 0L-77 -60Q-36 -69 0 -91Z" stroke="#88dfff" stroke-opacity=".6"/>
+<path d="M0 -91Q36 -69 77 -60L73 0Q69 58 0 95Z" fill="#6584ff" opacity=".10"/>
+<path d="M-49 43L-10 -52H11L51 43H28L0 -27L-26 43Z" fill="#e1faff"/>
+<path d="M-21 25L-14 8H42L34 25Z" fill="url(#ice)"/>
+</g>
+<g font-family="Segoe UI,Arial,sans-serif">
+<g transform="translate(57 55)"><path d="M0 17V12M8 17V8M16 17V4M24 17V0" stroke="#55ecff" stroke-linecap="round" stroke-width="4"/><text x="44" y="17" font-size="21" font-weight="700" letter-spacing="3.5" fill="#69eaff">AntiLTE VPN</text></g>
+<text x="50" y="167" fill="#f3f9ff" font-size="88" font-weight="700" letter-spacing="-3">MonopoD<tspan fill="url(#ice)">123</tspan></text>
+<text x="56" y="216" font-size="27" fill="#bed1ea">VPN-клиенты и сетевая инфраструктура</text>
+<g transform="translate(55 256)"><rect width="132" height="44" rx="22" fill="#10243c" stroke="#2c6689"/><text x="66" y="29" text-anchor="middle" fill="#a5eaff" font-size="20" font-weight="600">Android</text></g>
+<g transform="translate(201 256)"><rect width="161" height="44" rx="22" fill="#10243c" stroke="#2c6689"/><text x="80.5" y="29" text-anchor="middle" fill="#a5eaff" font-size="20" font-weight="600">Android TV</text></g>
+<g transform="translate(376 256)"><rect width="144" height="44" rx="22" fill="#10243c" stroke="#2c6689"/><text x="72" y="29" text-anchor="middle" fill="#a5eaff" font-size="20" font-weight="600">Windows</text></g>
+<g transform="translate(534 256)"><rect width="110" height="44" rx="22" fill="#10243c" stroke="#2c6689"/><text x="55" y="29" text-anchor="middle" fill="#a5eaff" font-size="20" font-weight="600">Linux</text></g>
+</g></g><rect x="1" y="1" width="1198" height="352" rx="26" stroke="url(#ice)" stroke-opacity=".55" stroke-width="2" fill="none"/></svg>
